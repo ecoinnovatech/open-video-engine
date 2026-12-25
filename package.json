@@ -1,0 +1,28 @@
+{
+  "name": "open-video-engine",
+  "version": "0.1.0",
+  "description": "Open-source educational video production framework",
+  "type": "module",
+  "author": "EcoInnovaTech",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ecoinnovatech/open-video-engine.git"
+  },
+  "keywords": [
+    "video",
+    "animation",
+    "education",
+    "engineering",
+    "ffmpeg",
+    "automation"
+  ]
+}
